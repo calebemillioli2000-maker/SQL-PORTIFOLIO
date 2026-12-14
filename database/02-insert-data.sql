@@ -1,11 +1,14 @@
--- Insert departments
+-- Enable foreign key enforcement / Ativar a verificacao das chaves estrangeiras
+PRAGMA foreign_keys = ON;
+
+-- Insert departments / Inserir departamentos
 INSERT INTO departments (name) VALUES
 ('Technology'),
 ('Human Resources'),
 ('Sales'),
 ('Finance');
 
--- Insert employees
+-- Insert employees / Inserir funcionarios
 INSERT INTO employees (name, position, salary, department_id) VALUES
 ('John Smith', 'Data Analyst', 4500, 1),
 ('Mary Johnson', 'Developer', 5200, 1),
@@ -16,16 +19,16 @@ INSERT INTO employees (name, position, salary, department_id) VALUES
 ('Michael Anderson', 'Data Analyst', 5000, 1),
 ('Barbara Thomas', 'Sales Representative', 3500, 3);
 
--- Insert customers
+-- Insert customers / Inserir clientes
 INSERT INTO customers (name, city) VALUES
 ('Alpha Solutions', 'Sao Paulo'),
-('Beta Comércio', 'Rio de Janeiro'),
+('Beta Comercio', 'Rio de Janeiro'),
 ('Gamma Tech', 'Belo Horizonte'),
 ('Delta Services', 'Vitoria'),
 ('Epsilon Group', 'Sao Paulo'),
 ('Zeta Business', 'Curitiba');
 
--- Insert sales
+-- Insert sales / Inserir vendas
 INSERT INTO sales (customer_id, employee_id, sale_date, total) VALUES
 (1, 4, '2026-01-10', 15000),
 (2, 5, '2026-01-12', 8500),
