@@ -1,3 +1,8 @@
+-- Insert sample data safely / Inserir dados de exemplo com seguranca
+-- Re-running this script will not duplicate unchanged sample records. / Executar este script novamente nao duplicara os registros de exemplo que permanecerem iguais.
+-- The NOT EXISTS checks compare the identifying values used in each INSERT. / As verificacoes NOT EXISTS comparam os valores usados para identificar cada registro.
+-- Existing records are never deleted or overwritten. / Registros existentes nunca sao apagados ou sobrescritos.
+
 -- Enable foreign key enforcement / Ativar a verificacao das chaves estrangeiras
 PRAGMA foreign_keys = ON;
 
