@@ -22,7 +22,7 @@ INSERT INTO employees (name, position, salary, department_id) VALUES
 -- Insert customers / Inserir clientes
 INSERT INTO customers (name, city) VALUES
 ('Alpha Solutions', 'Sao Paulo'),
-('Beta Comercio', 'Rio de Janeiro'),
+('Beta Comércio', 'Rio de Janeiro'),
 ('Gamma Tech', 'Belo Horizonte'),
 ('Delta Services', 'Vitoria'),
 ('Epsilon Group', 'Sao Paulo'),
