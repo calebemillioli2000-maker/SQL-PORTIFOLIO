@@ -34,7 +34,7 @@ WHERE id NOT IN (
 
 
 -- 4. Create a view with sales details / Criar uma visualização com detalhes das vendas
-CREATE VIEW sales_details AS
+CREATE VIEW IF NOT EXISTS sales_details AS
 SELECT
     sales.id AS sale_id,
     customers.name AS customer_name,
@@ -54,7 +54,7 @@ FROM sales_details;
 
 
 -- 6. Create a view with total revenue by customer / Criar uma visualização com a receita total por cliente
-CREATE VIEW customer_revenue AS
+CREATE VIEW IF NOT EXISTS customer_revenue AS
 SELECT
     customers.name AS customer_name,
     SUM(sales.total) AS total_revenue
